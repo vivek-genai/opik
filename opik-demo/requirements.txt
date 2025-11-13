@@ -1,0 +1,5 @@
+opik
+crewai
+langchain
+langchain-openai
+python-dotenv
